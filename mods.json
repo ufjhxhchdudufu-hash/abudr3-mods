@@ -41,7 +41,7 @@
     "category": "Gameplay",
     "description": "Increases the maximum item stack size from 40 up to 64.",
     "size": "1.54 KB",
-    "image": "https://raw.githubusercontent.com/ufjhxhchdudufu-hash/abudr3-mods/main/64max.jpg",
+    "image": "https://raw.githubusercontent.com/ufjhxhchdudufu-hash/abudr3-mods/main/max.jpg",
     "download": "https://raw.githubusercontent.com/ufjhxhchdudufu-hash/abudr3-mods/main/64Max.1.9.5.1.scmod"
   },
   {
@@ -162,3 +162,4 @@
     "download": "https://raw.githubusercontent.com/ufjhxhchdudufu-hash/abudr3-mods/main/Wood_Planks.1.9.5.1.scmod"
   }
 ]
+

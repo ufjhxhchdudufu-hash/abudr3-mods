@@ -5,17 +5,26 @@
     "category": "Shaders & Realism",
     "description": "Enhances grass appearance and rendering in Survivalcraft 2 for a more natural look.",
     "size": "12.12 KB",
-    "image": "",
+    "image": "https://raw.githubusercontent.com/ufjhxhchdudufu-hash/abudr3-mods/main/better_grass.jpg",
     "download": "https://raw.githubusercontent.com/ufjhxhchdudufu-hash/abudr3-mods/main/Better_Grass.1.9.5.1.scmod"
   },
   {
-    "name": "Minimap (Full Pack - 2 Mods)",
+    "name": "Minimap (Part 1 of 2)",
     "version": "API 1.9.5.1",
     "category": "HUD & Tools",
-    "description": "Adds a live minimap to the screen. Requires BOTH files ('Minimap.1.9.5.1.scmod and *Minimap.1.9.5.1.scmod) installed together to work.",
-    "size": "320.67 KB",
-    "image": "",
+    "description": "Adds a live minimap to the screen. IMPORTANT: Must download and install BOTH Part 1 and Part 2 together to work!",
+    "size": "60 KB",
+    "image": "https://raw.githubusercontent.com/ufjhxhchdudufu-hash/abudr3-mods/main/minimap.jpg",
     "download": "https://raw.githubusercontent.com/ufjhxhchdudufu-hash/abudr3-mods/main/'Minimap.1.9.5.1.scmod"
+  },
+  {
+    "name": "Minimap (Part 2 of 2)",
+    "version": "API 1.9.5.1",
+    "category": "HUD & Tools",
+    "description": "Second required file for the live minimap mod. IMPORTANT: Must download and install BOTH Part 1 and Part 2 together to work!",
+    "size": "320.67 KB",
+    "image": "https://raw.githubusercontent.com/ufjhxhchdudufu-hash/abudr3-mods/main/minimap.jpg",
+    "download": "https://raw.githubusercontent.com/ufjhxhchdudufu-hash/abudr3-mods/main/*Minimap.1.9.5.1.scmod"
   },
   {
     "name": "Realistic Shader",
@@ -23,7 +32,7 @@
     "category": "Shaders & Realism",
     "description": "Lightweight mobile-optimized shader featuring a sharp enlarged sun disc, deeper water with smooth sky reflection, and calm waves for stable FPS.",
     "size": "4.04 KB",
-    "image": "",
+    "image": "https://raw.githubusercontent.com/ufjhxhchdudufu-hash/abudr3-mods/main/realistic_shader.jpg",
     "download": "https://raw.githubusercontent.com/ufjhxhchdudufu-hash/abudr3-mods/main/RealisticShader.scmod"
   },
   {
@@ -32,7 +41,7 @@
     "category": "Gameplay",
     "description": "Increases the maximum item stack size from 40 up to 64.",
     "size": "1.54 KB",
-    "image": "",
+    "image": "https://raw.githubusercontent.com/ufjhxhchdudufu-hash/abudr3-mods/main/64max.jpg",
     "download": "https://raw.githubusercontent.com/ufjhxhchdudufu-hash/abudr3-mods/main/64Max.1.9.5.1.scmod"
   },
   {
@@ -41,7 +50,7 @@
     "category": "Survival",
     "description": "Adds a thirst and hydration system allowing you to drink water to survive.",
     "size": "35.31 KB",
-    "image": "",
+    "image": "https://raw.githubusercontent.com/ufjhxhchdudufu-hash/abudr3-mods/main/drink_water.jpg",
     "download": "https://raw.githubusercontent.com/ufjhxhchdudufu-hash/abudr3-mods/main/Drink_Water.1.9.5.1.scmod"
   },
   {
@@ -50,7 +59,7 @@
     "category": "Survival",
     "description": "Gradually regenerates health over time (half a heart every 20 seconds).",
     "size": "11.08 KB",
-    "image": "",
+    "image": "https://raw.githubusercontent.com/ufjhxhchdudufu-hash/abudr3-mods/main/health_recovery.jpg",
     "download": "https://raw.githubusercontent.com/ufjhxhchdudufu-hash/abudr3-mods/main/Health_Recovery.1.9.5.1.scmod"
   },
   {
@@ -59,7 +68,7 @@
     "category": "Shaders & Realism",
     "description": "Upgrades in-game visual effects and particles to high resolution.",
     "size": "6.88 MB",
-    "image": "",
+    "image": "https://raw.githubusercontent.com/ufjhxhchdudufu-hash/abudr3-mods/main/high_res_effects.jpg",
     "download": "https://raw.githubusercontent.com/ufjhxhchdudufu-hash/abudr3-mods/main/High-Resolution_Effects.1.9.5.1.scmod"
   },
   {
@@ -68,7 +77,7 @@
     "category": "Gameplay",
     "description": "Allows you to sprint easily by double-tapping the movement control.",
     "size": "3.38 KB",
-    "image": "",
+    "image": "https://raw.githubusercontent.com/ufjhxhchdudufu-hash/abudr3-mods/main/run.jpg",
     "download": "https://raw.githubusercontent.com/ufjhxhchdudufu-hash/abudr3-mods/main/Run.1.9.5.1.scmod"
   },
   {
@@ -77,7 +86,7 @@
     "category": "Weapons",
     "description": "Adds a powerful shotgun weapon to Survivalcraft 2.",
     "size": "97.70 KB",
-    "image": "",
+    "image": "https://raw.githubusercontent.com/ufjhxhchdudufu-hash/abudr3-mods/main/shotgun.jpg",
     "download": "https://raw.githubusercontent.com/ufjhxhchdudufu-hash/abudr3-mods/main/Shotgun.1.9.5.1.scmod"
   },
   {
@@ -86,7 +95,7 @@
     "category": "Weapons",
     "description": "Improves spear aiming and throwing mechanics for better accuracy.",
     "size": "2.76 KB",
-    "image": "",
+    "image": "https://raw.githubusercontent.com/ufjhxhchdudufu-hash/abudr3-mods/main/spear_better.jpg",
     "download": "https://raw.githubusercontent.com/ufjhxhchdudufu-hash/abudr3-mods/main/Spear_Better.1.9.5.1.scmod"
   },
   {
@@ -95,7 +104,7 @@
     "category": "HUD & Tools",
     "description": "Helps you track and locate your thrown spears easily.",
     "size": "14.42 KB",
-    "image": "",
+    "image": "https://raw.githubusercontent.com/ufjhxhchdudufu-hash/abudr3-mods/main/spear_locator.jpg",
     "download": "https://raw.githubusercontent.com/ufjhxhchdudufu-hash/abudr3-mods/main/Spear_Locator.1.9.5.1.scmod"
   },
   {
@@ -104,7 +113,7 @@
     "category": "Textures & Realism",
     "description": "Enhances animal and creature models and textures for a more realistic world.",
     "size": "8.49 MB",
-    "image": "",
+    "image": "https://raw.githubusercontent.com/ufjhxhchdudufu-hash/abudr3-mods/main/realistic_creatures.jpg",
     "download": "https://raw.githubusercontent.com/ufjhxhchdudufu-hash/abudr3-mods/main/Survivalcraft_Realistic_Creatures_API1.9.5.1.scmod"
   },
   {
@@ -113,7 +122,7 @@
     "category": "HUD & Tools",
     "description": "Displays an on-screen time and danger indicator clock.",
     "size": "3.21 KB",
-    "image": "",
+    "image": "https://raw.githubusercontent.com/ufjhxhchdudufu-hash/abudr3-mods/main/time_clock.jpg",
     "download": "https://raw.githubusercontent.com/ufjhxhchdudufu-hash/abudr3-mods/main/Time_Clock.1.9.5.1.scmod"
   },
   {
@@ -122,7 +131,7 @@
     "category": "Shaders & Realism",
     "description": "Dynamic handheld torch lighting that illuminates your surroundings while walking.",
     "size": "4.08 KB",
-    "image": "",
+    "image": "https://raw.githubusercontent.com/ufjhxhchdudufu-hash/abudr3-mods/main/torch_light.jpg",
     "download": "https://raw.githubusercontent.com/ufjhxhchdudufu-hash/abudr3-mods/main/Torch_Light.1.9.5.1.scmod"
   },
   {
@@ -131,7 +140,7 @@
     "category": "Gameplay",
     "description": "Enables faster tree-felling by breaking the entire tree at once.",
     "size": "696.00 B",
-    "image": "",
+    "image": "https://raw.githubusercontent.com/ufjhxhchdudufu-hash/abudr3-mods/main/tree_breaking.jpg",
     "download": "https://raw.githubusercontent.com/ufjhxhchdudufu-hash/abudr3-mods/main/Tree_Breaking.1.9.5.1.scmod"
   },
   {
@@ -140,7 +149,7 @@
     "category": "Weapons",
     "description": "Adds versatile new uses and abilities to the cleaver weapon.",
     "size": "617.00 B",
-    "image": "",
+    "image": "https://raw.githubusercontent.com/ufjhxhchdudufu-hash/abudr3-mods/main/cleaver.jpg",
     "download": "https://raw.githubusercontent.com/ufjhxhchdudufu-hash/abudr3-mods/main/Versatile_uses%20in_cleaver.1.9.5.1.scmod"
   },
   {
@@ -149,8 +158,7 @@
     "category": "Building",
     "description": "Adds custom wood planks variations and building options.",
     "size": "490.00 B",
-    "image": "",
+    "image": "https://raw.githubusercontent.com/ufjhxhchdudufu-hash/abudr3-mods/main/wood_planks.jpg",
     "download": "https://raw.githubusercontent.com/ufjhxhchdudufu-hash/abudr3-mods/main/Wood_Planks.1.9.5.1.scmod"
   }
 ]
-
